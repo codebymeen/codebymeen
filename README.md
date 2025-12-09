@@ -3,7 +3,7 @@
 
 - 🌱 Currently learning **React & Node.js**  
 - 💻 Experienced with **Java, C++, MySQL, JDBC, Java Swing, JavaFX, DSA**  
-- 📚 Projects: Hotel Management System, CampusConnect, Resume Builder ,Travel Management System 
+- 📚 Projects: Hotel Management System, CampusConnect,Travel Management System 
 - 📫 Reach me at: yashmeenk77@gmail.com
 
 - 
